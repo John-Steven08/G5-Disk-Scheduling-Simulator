@@ -1,7 +1,6 @@
 """
 algorithms.py
 Core Disk Scheduling Algorithms (FCFS, SSTF, Elevator / SCAN) and Input Validation
-PT 101 - Platform Technologies Final Project | Batangas State University - CICS
 """
 
 from typing import List, Tuple, Dict, Any
