@@ -1,7 +1,6 @@
 """
 fcfs.py
 First-Come, First-Served (FCFS) Disk Scheduling Algorithm
-PT 101 - Platform Technologies Final Project | Batangas State University - CICS
 """
 
 from typing import List, Dict, Any
