@@ -6,7 +6,6 @@ The implementations live in their own files:
     sstf.py        - Shortest Seek Time First
     scan.py        - Elevator / SCAN
     validation.py  - Input validation
-PT 101 - Platform Technologies Final Project | Batangas State University - CICS
 """
 
 from fcfs import simulate_fcfs
