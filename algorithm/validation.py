@@ -1,7 +1,6 @@
 """
 validation.py
 Input Validation for the Disk Scheduling Simulator
-PT 101 - Platform Technologies Final Project | Batangas State University - CICS
 """
 
 from typing import List, Tuple
